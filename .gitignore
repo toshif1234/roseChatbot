@@ -1,0 +1,6 @@
+/FE/node_modules
+/BE/__pycache__/
+/BE/env/
+/BE/.env
+/BE/.venv/
+/BE/myenv/

@@ -1,0 +1,290 @@
+{
+  "kpi": {
+    "total_employees": 245,
+    "active_employees": 238,
+    "avg_hours": 38.5,
+    "productivity_score": 87.2
+  },
+  "charts": {
+    "department_distribution": {
+      "title": "Employee Distribution by Department",
+      "type": "doughnut",
+      "data": {
+        "labels": ["Engineering", "Sales", "Marketing", "HR", "Finance", "Operations"],
+        "datasets": [{
+          "data": [65, 30, 25, 15, 20, 90],
+          "backgroundColor": ["#FF6384", "#36A2EB", "#FFCE56", "#4BC0C0", "#9966FF", "#FF9F40"]
+        }]
+      }
+    },
+    "attendance_trends": {
+      "title": "Monthly Attendance Trends",
+      "type": "line",
+      "data": {
+        "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "datasets": [{
+          "label": "Attendance Rate (%)",
+          "data": [95, 96, 94, 97, 96, 95, 98, 97, 96, 95, 97, 98],
+          "borderColor": "#36A2EB",
+          "tension": 0.4
+        }]
+      }
+    },
+    "productivity_metrics": {
+      "title": "Team Productivity Scores",
+      "type": "bar",
+      "data": {
+        "labels": ["Team A", "Team B", "Team C", "Team D", "Team E"],
+        "datasets": [{
+          "label": "Productivity Score",
+          "data": [85, 92, 78, 88, 95],
+          "backgroundColor": "#4BC0C0"
+        }]
+      }
+    },
+    "work_hours_analysis": {
+      "title": "Weekly Work Hours Distribution",
+      "type": "bar",
+      "data": {
+        "labels": ["<30h", "30-35h", "35-40h", "40-45h", "45h+"],
+        "datasets": [{
+          "label": "Number of Employees",
+          "data": [5, 15, 120, 80, 25],
+          "backgroundColor": "#9966FF"
+        }]
+      }
+    },
+    "task_completion": {
+      "title": "Task Completion Rates",
+      "type": "line",
+      "data": {
+        "labels": ["Week 1", "Week 2", "Week 3", "Week 4"],
+        "datasets": [{
+          "label": "Completion Rate (%)",
+          "data": [85, 88, 92, 95],
+          "borderColor": "#FF6384",
+          "tension": 0.4
+        }]
+      }
+    },
+    "employee_satisfaction": {
+      "title": "Employee Satisfaction Survey",
+      "type": "polarArea",
+      "data": {
+        "labels": ["Very Satisfied", "Satisfied", "Neutral", "Unsatisfied", "Very Unsatisfied"],
+        "datasets": [{
+          "data": [35, 45, 12, 5, 3],
+          "backgroundColor": ["#FF6384", "#36A2EB", "#FFCE56", "#4BC0C0", "#9966FF"]
+        }]
+      }
+    },
+    "performance_ratings": {
+      "title": "Performance Ratings Distribution",
+      "type": "bar",
+      "data": {
+        "labels": ["1 - Poor", "2 - Below Avg", "3 - Average", "4 - Good", "5 - Excellent"],
+        "datasets": [{
+          "label": "Number of Employees",
+          "data": [2, 8, 45, 120, 70],
+          "backgroundColor": "#FF9F40"
+        }]
+      }
+    },
+    "training_progress": {
+      "title": "Training Completion Progress",
+      "type": "line",
+      "data": {
+        "labels": ["Q1", "Q2", "Q3", "Q4"],
+        "datasets": [
+          {
+            "label": "Technical Training",
+            "data": [65, 75, 82, 90],
+            "borderColor": "#FF6384"
+          },
+          {
+            "label": "Soft Skills",
+            "data": [70, 78, 85, 88],
+            "borderColor": "#36A2EB"
+          }
+        ]
+      }
+    },
+    "overtime_analysis": {
+      "title": "Monthly Overtime Hours",
+      "type": "bar",
+      "data": {
+        "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+        "datasets": [{
+          "label": "Overtime Hours",
+          "data": [120, 95, 150, 80, 110, 130],
+          "backgroundColor": "#FF6384"
+        }]
+      }
+    },
+    "leave_patterns": {
+      "title": "Leave Types Distribution",
+      "type": "pie",
+      "data": {
+        "labels": ["Sick Leave", "Vacation", "Personal", "Emergency", "Other"],
+        "datasets": [{
+          "data": [25, 45, 15, 8, 7],
+          "backgroundColor": ["#FF6384", "#36A2EB", "#FFCE56", "#4BC0C0", "#9966FF"]
+        }]
+      }
+    },
+    "project_completion": {
+      "title": "Project Completion Timeline",
+      "type": "line",
+      "data": {
+        "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+        "datasets": [
+          {
+            "label": "Completed Projects",
+            "data": [2, 5, 8, 12, 15, 20],
+            "borderColor": "#4BC0C0"
+          },
+          {
+            "label": "Ongoing Projects",
+            "data": [15, 18, 20, 22, 25, 28],
+            "borderColor": "#FF6384"
+          }
+        ]
+      }
+    },
+    "skill_distribution": {
+      "title": "Skill Level Distribution",
+      "type": "radar",
+      "data": {
+        "labels": ["Technical", "Communication", "Leadership", "Problem Solving", "Creativity", "Teamwork"],
+        "datasets": [
+          {
+            "label": "Current Level",
+            "data": [75, 70, 65, 80, 60, 85],
+            "borderColor": "#FF6384"
+          },
+          {
+            "label": "Target Level",
+            "data": [85, 80, 75, 85, 75, 90],
+            "borderColor": "#36A2EB"
+          }
+        ]
+      }
+    },
+    "team_performance": {
+      "title": "Team Performance Comparison",
+      "type": "bar",
+      "data": {
+        "labels": ["Engineering", "Sales", "Marketing", "Support", "Operations"],
+        "datasets": [
+          {
+            "label": "Q1 Performance",
+            "data": [85, 78, 82, 75, 80],
+            "backgroundColor": "#36A2EB"
+          },
+          {
+            "label": "Q2 Performance",
+            "data": [88, 82, 85, 78, 83],
+            "backgroundColor": "#4BC0C0"
+          }
+        ]
+      }
+    },
+    "workload_distribution": {
+      "title": "Workload Distribution by Role",
+      "type": "bar",
+      "data": {
+        "labels": ["Managers", "Seniors", "Mid-level", "Juniors", "Interns"],
+        "datasets": [{
+          "label": "Average Weekly Hours",
+          "data": [45, 42, 40, 38, 35],
+          "backgroundColor": "#9966FF"
+        }]
+      }
+    },
+    "remote_vs_office": {
+      "title": "Remote vs Office Productivity",
+      "type": "doughnut",
+      "data": {
+        "labels": ["Remote - High", "Remote - Medium", "Remote - Low", "Office - High", "Office - Medium", "Office - Low"],
+        "datasets": [{
+          "data": [30, 45, 25, 35, 40, 25],
+          "backgroundColor": ["#FF6384", "#FF9F40", "#FFCD56", "#36A2EB", "#4BC0C0", "#9966FF"]
+        }]
+      }
+    },
+    "employee_turnover": {
+      "title": "Employee Turnover Rate",
+      "type": "line",
+      "data": {
+        "labels": ["2020", "2021", "2022", "2023"],
+        "datasets": [{
+          "label": "Turnover Rate (%)",
+          "data": [12, 10, 8, 6],
+          "borderColor": "#FF6384",
+          "tension": 0.4
+        }]
+      }
+    },
+    "promotion_trends": {
+      "title": "Promotion Trends by Department",
+      "type": "bar",
+      "data": {
+        "labels": ["Engineering", "Sales", "Marketing", "HR", "Finance"],
+        "datasets": [
+          {
+            "label": "2022 Promotions",
+            "data": [8, 5, 4, 2, 3],
+            "backgroundColor": "#36A2EB"
+          },
+          {
+            "label": "2023 Promotions",
+            "data": [12, 7, 6, 3, 4],
+            "backgroundColor": "#4BC0C0"
+          }
+        ]
+      }
+    },
+    "salary_analysis": {
+      "title": "Salary Distribution by Level",
+      "type": "bar",
+      "data": {
+        "labels": ["Entry", "Junior", "Mid", "Senior", "Lead", "Manager"],
+        "datasets": [{
+          "label": "Average Salary ($)",
+          "data": [45000, 65000, 85000, 110000, 130000, 150000],
+          "backgroundColor": "#FF9F40"
+        }]
+      }
+    },
+    "benefits_utilization": {
+      "title": "Benefits Utilization Rate",
+      "type": "pie",
+      "data": {
+        "labels": ["Health Insurance", "Retirement", "Training", "Wellness", "Other"],
+        "datasets": [{
+          "data": [45, 30, 15, 8, 2],
+          "backgroundColor": ["#FF6384", "#36A2EB", "#FFCE56", "#4BC0C0", "#9966FF"]
+        }]
+      }
+    },
+    "wellness_metrics": {
+      "title": "Employee Wellness Metrics",
+      "type": "radar",
+      "data": {
+        "labels": ["Physical", "Mental", "Social", "Financial", "Career", "Overall"],
+        "datasets": [
+          {
+            "label": "Current Score",
+            "data": [75, 70, 80, 65, 78, 72],
+            "borderColor": "#FF6384"
+          },
+          {
+            "label": "Industry Average",
+            "data": [70, 65, 75, 60, 70, 68],
+            "borderColor": "#36A2EB"
+          }
+        ]
+      }
+    }
+  }
+}

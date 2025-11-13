@@ -1,0 +1,11 @@
+id,name,department,position,salary,join_date,attendance_rate,productivity_score,work_hours,overtime_hours,performance_rating,training_completed,satisfaction_score,location,manager,projects_completed,skills,leave_days,wellness_score,benefits_utilization,remote_work
+1,John Smith,Engineering,Senior Developer,95000,2020-03-15,96.5,88.2,40.5,5.2,4.5,8,4.2,Office,Alice Brown,12,"JavaScript,Python,React",8,4.1,85,0
+2,Sarah Johnson,Sales,Sales Manager,85000,2019-07-22,98.2,92.1,42.0,3.8,4.8,6,4.5,Remote,Bob Wilson,18,"Negotiation,CRM,Presentation",12,4.3,90,1
+3,Michael Chen,Engineering,DevOps Engineer,105000,2021-01-10,95.8,85.7,41.2,6.5,4.2,10,3.9,Office,Alice Brown,8,"AWS,Docker,Kubernetes",10,3.8,80,0
+4,Emily Davis,Marketing,Content Strategist,75000,2020-11-05,97.1,89.5,39.8,2.5,4.6,7,4.4,Hybrid,Carol Lee,15,"SEO,Content Writing,Analytics",15,4.2,88,2
+5,David Wilson,HR,HR Specialist,70000,2018-09-14,99.0,87.8,38.5,1.2,4.3,9,4.1,Office,David Kim,20,"Recruitment,Training,Compliance",5,4.0,75,0
+6,Jennifer Brown,Finance,Financial Analyst,88000,2019-04-30,96.8,91.3,40.8,4.2,4.7,11,4.3,Remote,Eve Johnson,14,"Excel,Analysis,Reporting",9,4.4,92,1
+7,Robert Taylor,Operations,Operations Manager,92000,2017-12-01,98.5,93.2,43.5,5.8,4.9,5,4.6,Office,Frank Miller,22,"Process,Management,Logistics",7,4.5,95,0
+8,Maria Garcia,Sales,Sales Representative,65000,2022-02-18,94.2,84.6,41.5,4.5,3.9,4,3.8,Hybrid,Bob Wilson,9,"Sales,Communication,CRM",11,3.7,70,2
+9,James Miller,Engineering,Frontend Developer,87000,2020-08-12,95.5,86.9,39.5,3.2,4.1,12,4.0,Remote,Alice Brown,11,"React,JavaScript,CSS",6,4.1,82,1
+10,Lisa Anderson,Marketing,Social Media Manager,68000,2021-06-25,97.8,90.2,40.2,2.8,4.4,8,4.2,Office,Carol Lee,13,"Social Media,Content,Analytics",8,4.3,85,0
